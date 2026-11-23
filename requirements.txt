@@ -1,0 +1,6 @@
+django
+channels
+daphne
+psycopg2-binary
+psutil
+python-dotenv
